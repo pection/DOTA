@@ -1,2 +1,15 @@
 # DOTA
  DOTA: Deformable Optimized Transformer Architecture for End-to-End Text Recognition with Retrieval-Augmented Generation
+
+## Cite
+If you find this helpful, please cite this paper:
+```
+@inproceedings{nithisopa2025dota,
+  title={DOTA: Deformable Optimized Transformer Architecture for End-to-End Text Recognition with Retrieval-Augmented Generation},
+  author={Nithisopa, Naphat and Panboonyuen, Teerapong},
+  booktitle={2025 17th International Conference on Knowledge and Smart Technology (KST)},
+  pages={301--306},
+  year={2025},
+  organization={IEEE}
+}
+```
